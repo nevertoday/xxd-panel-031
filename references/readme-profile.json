@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 031｜Allegorical Rubbing: distils a photo into one meaning-led core motif: it first reads the subject's symbolism or cultural character, then rebuilds it as a single motif with very few meaningful supporting forms through silhouette, negative space, merging and symbolic simplification, all locked to a strict geometric skeleton of circles, squares, triangles, arcs, axes or repeated ratios, on bright pale paper with one dark colour for structure and one or two theme colours from the photo, in a woodcut-rubbing and dry-brush screenprint texture whose broken ink stays inside the forms while edges stay crisp, plus a few small titles and notes on the geometry. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-031 or asks for folk-rubbing motifs, woodcut-print symbolic posters or geometric cultural-emblem graphics from a photo.",
-  "short_description": "寓意拓印：先读懂照片的寓意，再提炼成一个几何严谨、拓印粗粝的核心母题",
+  "short_description": "碎墨大色圆·干刷丝网印·棉纸拓片：先读懂照片的寓意，再提炼成一个几何严谨、拓印粗粝的核心母题",
   "zh-CN": {
-    "name": "寓意拓印",
+    "name": "碎墨大色圆·干刷丝网印·棉纸拓片",
+    "old_name": "寓意拓印",
+    "open": "色块里面满是断墨和露白，大轮廓和几何线却收得很清楚。这套画风就是拿粗糙的木刻拓印，去填规整的几何形。",
+    "points": [
+      {
+        "title": "半个番茄缩成一个圆",
+        "text": "煎鸡胸肉那张，细圆环左下弧上那个朱红圆点原本是半个番茄。砧板、餐巾、饼干和酒杯都省掉了，只留下肉片、小刀和这个红圆。少了杂物打岔，肉片在圆环里外排开，切口轮廓看着特别清楚。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "摸着发糙的砖红印片",
+        "text": "捧脸嘟嘴那张，换上干刷拓印就有了粗纸的手感。黑头发和黄衣服都印成了砖红，上面满是干涩的露白擦痕。拿在手里像刚揭下来的木版印片，手指摸过去会觉得发糙。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "想让画面既有木刻的粗糙，又不显得脏乱，办法就是把肌理关在轮廓里。提示词里说清楚就行：断墨和露白留在色块里，外沿和几何线切齐。里外分开管，粗粝和规整就能并存。",
+    "trick_prompt": "浅色棉纸底，主体简化为几何块面与辅助线，取原图少色套印；断墨露白留在色块内部，外轮廓与几何边界切齐。",
+    "when": "挑轮廓干脆、色彩有重点的图：一池浮叶、几片切好的肉，或者一张卡通头像。",
     "tagline": "先读懂照片背后的寓意，再提炼成一个几何严谨、带拓印粗粝感的核心母题。",
     "look": "不逐一翻译照片里的元素，也不加泛泛的传统纹样，只留一个核心视觉母题和极少几个真正有叙事意义的辅助形，用剪影、负形、局部放大、形态合并和符号化来表达它背后的意义。画面建立在严谨的几何骨架上，从主体结构里提炼圆、方、三角、弧线、轴线或重复比例，所有图形、文字和留白都与之对齐、共轴、嵌套或按比例递进；远看秩序清楚，近看才见印痕。底是明亮的浅色纸，一个深色撑起骨架，再用一到两个照片里的主题色。质感是木刻拓印、干刷丝网和旧图录印刷，断墨、擦痕和露底只在图形内部，边界保持清楚准确。文字只是少量标题和微型注释，顺着几何轴线或负形排布。",
     "traits": [
