@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-031"
   short_description: "碎墨大色圆·干刷丝网印·棉纸拓片：先读懂照片的寓意，再提炼成一个几何严谨、拓印粗粝的核心母题"
-  default_prompt: "Use $xxd-panel-031 to turn my photo into Allegorical Rubbing artwork."
+  default_prompt: "Use $xxd-panel-031 to turn my photo into Broken-Ink Discs artwork."
 
 policy:
   allow_implicit_invocation: true

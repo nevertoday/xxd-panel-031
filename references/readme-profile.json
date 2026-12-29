@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 031｜Allegorical Rubbing: distils a photo into one meaning-led core motif: it first reads the subject's symbolism or cultural character, then rebuilds it as a single motif with very few meaningful supporting forms through silhouette, negative space, merging and symbolic simplification, all locked to a strict geometric skeleton of circles, squares, triangles, arcs, axes or repeated ratios, on bright pale paper with one dark colour for structure and one or two theme colours from the photo, in a woodcut-rubbing and dry-brush screenprint texture whose broken ink stays inside the forms while edges stay crisp, plus a few small titles and notes on the geometry. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-031 or asks for folk-rubbing motifs, woodcut-print symbolic posters or geometric cultural-emblem graphics from a photo.",
+  "skill_description": "XXD Panel 031｜Broken-Ink Discs: distils a photo into one meaning-led core motif: it first reads the subject's symbolism or cultural character, then rebuilds it as a single motif with very few meaningful supporting forms through silhouette, negative space, merging and symbolic simplification, all locked to a strict geometric skeleton of circles, squares, triangles, arcs, axes or repeated ratios, on bright pale paper with one dark colour for structure and one or two theme colours from the photo, in a woodcut-rubbing and dry-brush screenprint texture whose broken ink stays inside the forms while edges stay crisp, plus a few small titles and notes on the geometry. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-031 or asks for folk-rubbing motifs, woodcut-print symbolic posters or geometric cultural-emblem graphics from a photo.",
   "short_description": "碎墨大色圆·干刷丝网印·棉纸拓片：先读懂照片的寓意，再提炼成一个几何严谨、拓印粗粝的核心母题",
   "zh-CN": {
     "name": "碎墨大色圆·干刷丝网印·棉纸拓片",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Allegorical Rubbing",
+    "name": "Broken-Ink Discs · Dry-Brush Screenprint · Rag-Paper Rubbing",
+    "old_name": "Allegorical Rubbing",
+    "open": "The colour blocks are full of broken ink and exposed paper, yet the big contours and geometric lines stay crisp. This style fills neat geometric shapes with the rough texture of a woodcut rubbing.",
+    "points": [
+      {
+        "title": "Half a tomato shrinks to a circle",
+        "text": "In the pan-seared chicken breast print, that vermilion dot on the lower-left arc of the thin ring started out as half a tomato. The chopping board, napkin, crackers and wine glass are all left out, leaving only the chicken slices, the small knife and that red circle. With no clutter to distract the eye, the slices are spread out inside and outside the ring, so the cut edges read clearly.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "A brick-red print that feels rough",
+        "text": "In the print of a person cupping their cheeks and pouting, the dry-brush screenprint technique gives the image the feel of coarse paper. The black hair and yellow top are both printed in brick red, full of dry, exposed-paper scuff marks. It looks like a sheet just pulled from a woodblock, as though it would feel rough under your fingertips.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "To get woodcut roughness without the mess, lock the texture inside the outlines. Just say so in the prompt: keep the broken ink and exposed paper inside the colour blocks, with the outer edges and geometric lines cut clean. Manage the inside and outside separately, and roughness and order sit side by side.",
+    "trick_prompt": "Pale cotton paper ground, subject simplified into geometric shapes and guide lines, overprinted in a few colours sampled from the original image; keep broken ink and exposed paper inside the colour blocks, with outer contours and geometric boundaries sharp and clean-edged.",
+    "when": "Pick images with crisp outlines and clear colour accents: a pond of floating leaves, a few slices of meat, or a cartoon avatar.",
     "tagline": "Reads the meaning behind a photo first, then distils it into one geometric motif with the rough texture of a folk rubbing.",
     "look": "The photo's elements are not translated one by one, and no generic traditional patterns are added: only one core motif and a very few supporting forms that truly carry the story remain, expressing the meaning behind the subject through silhouette, negative space, enlarged details, merged shapes and symbolic simplification. The picture rests on a strict geometric skeleton drawn from the subject's own structure, circles, squares, triangles, arcs, axes or repeated ratios, and every shape, line of text and empty area aligns with it, shares its axis, nests inside it or steps in proportion; from afar the order is clear, up close the print marks appear. The ground is bright pale paper with one dark colour carrying the structure and one or two theme colours from the photo. The texture mixes woodcut rubbing, dry-brush screenprint and old catalogue printing, with broken ink, scuffs and bare patches only inside the forms while edges stay crisp and exact. Text is just a few small titles and notes along the geometric axes or negative shapes.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "寓意の拓本",
-    "tagline": "まず写真の背後にある意味を読み取り、幾何学的に厳密で拓本のざらつきを持つ一つの中心モチーフにまとめます。",
+    "name": "かすれた大きな円・ドライブラシのシルクスクリーン・拓本",
+    "old_name": "寓意の拓本",
+    "open": "色面の中はかすれと紙地の抜けだらけなのに、大きな輪郭や幾何学の線はきっちり整っています。粗い木版刷りで、整った幾何学の形を埋める画風です。",
+    "points": [
+      {
+        "title": "半分のトマトが丸1つに",
+        "text": "焼いた鶏むね肉の1枚では、細い円の左下の弧に重なる朱色の丸が、もともとは半分のトマトでした。まな板やナプキン、クラッカー、グラスは省かれ、残ったのは切り分けた肉とナイフ、それにこの赤い丸だけです。余計なものがなくなったおかげで、円の内外に並んだ肉の切り口の輪郭がくっきり見えます。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "触るとザラつくレンガ色の1枚",
+        "text": "頬を押さえて口をとがらせた1枚では、ドライブラシのシルクスクリーンに変えると粗い紙の手触りが生まれます。黒い髪も黄色い服もレンガ色で刷られ、一面に乾いたかすれと紙地の抜けが広がっています。手に取ると、版から剥がしたばかりの木版刷りのようで、指でなぞるとザラっとしていそうです。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "木版のような粗さを出しつつ、画面を汚く見せないコツは、質感を輪郭の中に閉じ込めることです。プロンプトで「かすれと紙地の抜けは色面の中にとどめ、外側の縁と幾何学の線はシャープに整える」と伝えてみてください。中と外を分けて指定すれば、粗さと整った印象を両立できます。",
+    "trick_prompt": "淡いコットン紙の地、被写体を幾何学的な色面と補助線に簡略化、元画像から少数の色を抽出して重ね刷り、かすれと紙地の抜けは色面の内部にとどめ、外側の輪郭と幾何学的な境界はシャープに整える。",
+    "when": "輪郭がくっきりしていて、色の主役がはっきりした画像が向いています。池に浮かぶ葉や切り分けた肉、カートゥーン風の顔アイコンなどです。",
+    "tagline": "まず写真の奥にある意味を読み取り、幾何学的にきっちり整った、拓本のようにざらついた1つの中心モチーフにまとめます。",
     "look": "写真の要素を一つずつ置き換えたり、ありきたりな伝統文様を足したりはせず、中心となるモチーフ一つと、本当に物語を担う補助の形をごくわずかだけ残し、シルエット、負の形、部分の拡大、形の合体、記号化で、その背後の意味を表します。画面は厳密な幾何学の骨組みの上に成り立ち、主役自身の構造から円、四角、三角、弧、軸、繰り返す比率を取り出し、すべての形、文字、余白をそれにそろえ、軸を共有させ、入れ子にし、比率で段階づけます。遠目には秩序がはっきりし、近づくと刷りの跡が見えます。地は明るい淡い紙で、暗い色一つが骨組みを支え、写真から取ったテーマ色を一、二色使います。質感は木版の拓本、ドライブラシのシルクスクリーン、古い図録の印刷を混ぜたもので、かすれ、こすれ、地のぞきは形の内側だけにあり、輪郭はくっきり正確に保ちます。文字は少しの小さなタイトルと注記だけで、幾何学の軸や負の形に沿って置きます。",
     "traits": [
       "中心モチーフ",
       "民俗図録",
-      "ざらついた刷り跡",
-      "正確な秩序",
-      "象徴"
+      "粗い刷り跡",
+      "厳密な秩序",
+      "象徴性"
     ],
     "good": [
       "それ自体に意味や文化を持つ主役：石の獅子、門神、鯉、ザクロ、提灯",
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "우의적 탁본",
-    "tagline": "먼저 사진 뒤에 담긴 뜻을 읽고, 기하학적으로 엄밀하고 탁본의 거친 질감을 지닌 핵심 모티프 하나로 정리합니다.",
+    "name": "거친 원 · 드라이 브러시 실크스크린 · 코튼지 탁본",
+    "old_name": "우의적 탁본",
+    "open": "색면 안쪽은 잉크가 끊기고 종이 바탕이 허옇게 드러나 있는데, 큰 윤곽과 기하학 선은 깔끔하게 떨어져요. 거친 목판 탁본 질감으로 반듯한 기하학 도형을 채우는 화풍이에요.",
+    "points": [
+      {
+        "title": "토마토 반쪽이 원 하나로",
+        "text": "구운 닭가슴살 그림을 보면, 가는 원 왼쪽 아래 호에 걸린 주홍색 원이 원래 토마토 반쪽이에요. 도마와 냅킨, 크래커, 술잔은 싹 빼고 고기 조각과 작은 칼, 이 빨간 원만 남겼어요. 잡다한 소품이 빠지니 원 안팎으로 놓인 고기 조각의 단면 윤곽이 훨씬 또렷하게 보여요.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "만지면 까슬할 벽돌색 인쇄물",
+        "text": "볼을 감싸고 입술을 쭉 내민 그림은 드라이 브러시 탁본으로 바꾸자 거친 종이 결이 살아났어요. 검은 머리와 노란 옷이 모두 벽돌색으로 찍혔는데, 그 위에는 잉크가 덜 묻어 종이 바탕이 드러난 마른 자국이 가득해요. 방금 떼어 낸 목판 인쇄물을 손에 쥔 것 같아서, 손가락으로 쓸어 보면 까슬까슬할 것 같아요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "목판 같은 거친 느낌은 살리면서 지저분해 보이지 않게 하려면, 질감을 윤곽 안에 가두면 돼요. 프롬프트에 '끊긴 잉크와 드러난 바탕은 색면 안에만 두고, 바깥 테두리와 기하학 선은 깔끔하게 떨어지게 할 것'이라고 분명히 적어 주는 거예요. 안과 밖을 따로 다루면 거친 질감과 단정한 질서가 자연스럽게 한 화면에 공존해요.",
+    "trick_prompt": "연한 코튼지 바탕, 주 피사체는 기하학적 색면과 보조선으로 단순화, 원본에서 적은 수의 색만 뽑아 오버프린트, 끊긴 잉크와 드러난 바탕은 색면 내부에만 두고 바깥 윤곽과 기하학적 경계는 깔끔하게 떨어지게 마감함.",
+    "when": "윤곽이 또렷하고 포인트 색이 분명한 이미지를 고르면 좋아요. 연못에 뜬 잎사귀, 썰어 둔 고기 몇 조각, 만화 캐릭터 얼굴 같은 게 잘 어울려요.",
+    "tagline": "사진의 숨은 뜻을 먼저 읽고, 이를 정밀한 기하학 구조에 탁본의 거친 질감을 더한 핵심 모티프 하나로 압축합니다.",
     "look": "사진의 요소를 하나하나 옮기지도, 흔한 전통 문양을 덧붙이지도 않습니다. 핵심 시각 모티프 하나와 정말로 이야기를 담은 보조 형태 몇 개만 남기고, 실루엣, 음의 형태, 부분 확대, 형태 합치기, 기호화로 그 뒤에 담긴 의미를 표현합니다. 화면은 엄격한 기하 골격 위에 서며, 주인공 자체의 구조에서 원, 사각형, 삼각형, 호, 축, 반복 비율을 뽑아 모든 도형, 글자, 여백이 그것과 정렬하고 축을 공유하고 겹쳐 들어가고 비율로 단계를 이루게 합니다. 멀리서는 질서가 분명하고, 가까이서는 찍힌 자국이 보입니다. 바탕은 밝고 연한 종이이며, 어두운 색 하나가 골격을 받치고 사진에서 가져온 주제색 한두 가지를 씁니다. 질감은 목판 탁본, 드라이 브러시 실크스크린, 옛 도록 인쇄를 섞은 것으로, 먹 끊김, 긁힘, 바탕 드러남은 도형 안쪽에만 있고 경계는 또렷하고 정확합니다. 글자는 작은 제목과 메모 몇 개뿐이며 기하 축이나 음의 형태를 따라 놓입니다.",
     "traits": [
       "핵심 모티프",
       "민속 도록",
-      "거친 찍힘 자국",
-      "정확한 질서",
+      "거친 인쇄 질감",
+      "정밀한 질서",
       "상징"
     ],
     "good": [
@@ -107,12 +158,29 @@
     ]
   },
   "ar": {
-    "name": "نقش رمزي بالفرك",
-    "tagline": "يقرأ المعنى الكامن وراء الصورة أولاً، ثم يختصره في نقش هندسي واحد بملمس الفرك الشعبي الخشن.",
+    "name": "قرص حبر متقطع · طباعة شاشة حريرية بفرشاة جافة · طبعة ورق قطني",
+    "old_name": "نقش رمزي بالفرك",
+    "open": "تمتلئ الكتل اللونية بتقطّع الحبر وانكشاف بياض الورق، بينما تبقى الخطوط الخارجية والحدود الهندسية واضحة ومحكمة. فكرة هذا الأسلوب بسيطة: خذ الملمس الخشن لطبعات الحفر على الخشب واملأ به أشكالاً هندسية منضبطة.",
+    "points": [
+      {
+        "title": "نصف حبة طماطم يتقلص إلى دائرة",
+        "text": "في صورة صدر الدجاج المقلي، كانت تلك النقطة الحمراء الزنجفرية على القوس السفلي الأيسر من الحلقة الرفيعة نصف حبة طماطم في الأصل. حُذف لوح التقطيع ومنديل المائدة والبسكويت وكأس الشراب، ولم يبقَ سوى شرائح الدجاج والسكين الصغيرة وهذه الدائرة الحمراء. ومن دون تفاصيل تشتت العين، تتوزع الشرائح داخل الحلقة وخارجها، فتبدو حواف القَطْع ومحيط الشرائح في غاية الوضوح.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "طبعة قرميدية خشنة الملمس",
+        "text": "صورة الشخص الذي يضع كفّيه على خدّيه ويضمّ شفتيه اكتسبت إحساس الورق الخشن عند طباعتها بالفرشاة شبه الجافة. طُبع كل من الشعر الأسود والملابس الصفراء بالأحمر القرميدي، وتكسو السطح آثار احتكاك جافة ينكشف فيها بياض الورق. تبدو كأنها طبعة حفر على الخشب سُحبت للتو من القالب، وتشعر بخشونتها عندما تمرّر أصابعك عليها.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "حتى تحصل على خشونة طبعات الحفر على الخشب من دون أن تبدو الصورة متسخة أو فوضوية، احبس الملمس داخل محيط الأشكال. يكفي أن تحدد ذلك بوضوح في الموجّه: يبقى تقطّع الحبر وانكشاف بياض الورق داخل الكتل اللونية، بينما يكون محيط الأشكال حاداً والحدود الهندسية مضبوطة بدقة. وحين تفصل الداخل عن الخارج بهذه الطريقة، يجتمع الملمس الخشن والنظام الهندسي في صورة واحدة.",
+    "trick_prompt": "أرضية من ورق قطني فاتح، يُختزل الموضوع في كتل هندسية وخطوط مساعدة، مع طباعة متراكبة بألوان قليلة مستخلصة من الصورة الأصلية؛ يبقى تقطّع الحبر وانكشاف بياض الورق داخل الكتل اللونية، بينما يكون محيط الأشكال حاداً والحدود الهندسية مضبوطة بدقة.",
+    "when": "اختر صورة ذات خطوط خارجية واضحة وألوان مركّزة: بركة تطفو عليها أوراق نبات، أو بضع شرائح من اللحم المقطّع، أو صورة شخصية كرتونية.",
+    "tagline": "يفهم المغزى وراء الصورة أولاً، ثم يختزله في عنصر محوري واحد منضبط هندسياً، بملمس خشن كطبعات الحفر على الخشب.",
     "look": "لا تُترجم عناصر الصورة واحداً واحداً، ولا تُضاف زخارف تقليدية عامة: لا يبقى إلا نقش بصري جوهري واحد وأشكال مساعدة قليلة جداً تحمل الحكاية فعلاً، تعبّر عن المعنى الكامن وراء العنصر بالظلال والفراغ السلبي وتكبير التفاصيل ودمج الأشكال والتبسيط الرمزي. تقوم الصورة على هيكل هندسي صارم مستمد من بنية العنصر نفسه، من دوائر ومربعات ومثلثات وأقواس ومحاور ونِسب متكررة، ويتحاذى معه كل شكل وسطر وفراغ أو يشاركه المحور أو يتداخل فيه أو يتدرج بنسبته؛ من بعيد يتضح النظام، ومن قريب تظهر آثار الطباعة. الأرضية ورق فاتح مشرق، يحمل البنية فيه لون داكن واحد، مع لون أو لونين من ألوان الصورة. يمزج الملمس بين فرك النقوش الخشبية والطباعة الحريرية بالفرشاة الجافة وطباعة الكتالوجات القديمة، فتبقى انقطاعات الحبر والخدوش والفراغات داخل الأشكال فقط، بينما تظل الحواف حادة دقيقة. النص عناوين وملاحظات صغيرة قليلة على المحاور الهندسية أو الأشكال السالبة.",
     "traits": [
-      "نقش جوهري",
-      "كتالوج شعبي",
+      "عنصر محوري",
+      "دليل مصوّر للتراث الشعبي",
       "آثار طباعة خشنة",
       "نظام دقيق",
       "رمزية"

@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 031｜Allegorical Rubbing
+# XXD Panel 031｜Broken-Ink Discs · Dry-Brush Screenprint · Rag-Paper Rubbing
 
 **Reads the meaning behind a photo first, then distils it into one geometric motif with the rough texture of a folk rubbing.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The colour blocks are full of broken ink and exposed paper, yet the big contours and geometric lines stay crisp. This style fills neat geometric shapes with the rough texture of a woodcut rubbing.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090606881987600812"><img src="./assets/examples/sample-02.jpg" alt="Half a tomato shrinks to a circle"></a><br><strong>Half a tomato shrinks to a circle</strong><br>In the pan-seared chicken breast print, that vermilion dot on the lower-left arc of the thin ring started out as half a tomato. The chopping board, napkin, crackers and wine glass are all left out, leaving only the chicken slices, the small knife and that red circle. With no clutter to distract the eye, the slices are spread out inside and outside the ring, so the cut edges read clearly.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="A brick-red print that feels rough"><br><strong>A brick-red print that feels rough</strong><br>In the print of a person cupping their cheeks and pouting, the dry-brush screenprint technique gives the image the feel of coarse paper. The black hair and yellow top are both printed in brick red, full of dry, exposed-paper scuff marks. It looks like a sheet just pulled from a woodblock, as though it would feel rough under your fingertips.</td>
+  </tr>
+</table>
+
+**Steal this trick:** To get woodcut roughness without the mess, lock the texture inside the outlines. Just say so in the prompt: keep the broken ink and exposed paper inside the colour blocks, with the outer edges and geometric lines cut clean. Manage the inside and outside separately, and roughness and order sit side by side.
+
+Copy this line:
+
+> Pale cotton paper ground, subject simplified into geometric shapes and guide lines, overprinted in a few colours sampled from the original image; keep broken ink and exposed paper inside the colour blocks, with outer contours and geometric boundaries sharp and clean-edged.
+
+**When to use it:** Pick images with crisp outlines and clear colour accents: a pond of floating leaves, a few slices of meat, or a cartoon avatar.
+
+**Formerly:** Allegorical Rubbing<br>**Keywords:** Core motif · Folk catalogue · Rough print marks · Precise order · Symbolism
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 031 prompt.
 
-- **What it looks like:** The photo's elements are not translated one by one, and no generic traditional patterns are added: only one core motif and a very few supporting forms that truly carry the story remain, expressing the meaning behind the subject through silhouette, negative space, enlarged details, merged shapes and symbolic simplification. The picture rests on a strict geometric skeleton drawn from the subject's own structure, circles, squares, triangles, arcs, axes or repeated ratios, and every shape, line of text and empty area aligns with it, shares its axis, nests inside it or steps in proportion; from afar the order is clear, up close the print marks appear. The ground is bright pale paper with one dark colour carrying the structure and one or two theme colours from the photo. The texture mixes woodcut rubbing, dry-brush screenprint and old catalogue printing, with broken ink, scuffs and bare patches only inside the forms while edges stay crisp and exact. Text is just a few small titles and notes along the geometric axes or negative shapes.
-- **Keywords:** Core motif · Folk catalogue · Rough print marks · Precise order · Symbolism
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
